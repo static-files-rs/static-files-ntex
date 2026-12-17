@@ -1,6 +1,6 @@
 # static-files-ntex
 
-[Ntex](https://docs.rs/ntex/4.13/ntex/) responder integration for embedding and serving [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) resources.
+[Ntex](https://crates.io/crates/ntex) responder integration for embedding and serving [`static-files`](https://crates.io/crates/static-files) resources.
 
 ## Features
 
@@ -14,11 +14,11 @@
 ```toml
 [dependencies]
 ntex = { version = "4.13", features = ["tokio"] }
-static-files = "0.3.3"
+static-files = "0.3.4"
 static-files-ntex = "4.13"
 
 [build-dependencies]
-static-files = "0.3.3"
+static-files = "0.3.4"
 ```
 
 Legacy compatibility selection:
@@ -94,7 +94,7 @@ curl -i -X POST http://127.0.0.1:8080/       # 405 Method Not Allowed
 
 ## Version compatibility
 
-- Crate version tracks the [`ntex`](https://docs.rs/ntex/4.13/ntex/) line (`4.13.x` for [`ntex`](https://docs.rs/ntex/4.13/ntex/) `4.13.x`).
+- Crate version tracks the [`ntex`](https://crates.io/crates/ntex) line (`4.13.x` for [`ntex`](https://crates.io/crates/ntex) `4.13.x`).
 - Default feature: `static-files-03`; optional legacy feature: `static-files-02`.
 - Incompatible `static-files` API lines are additive features; changing the default or removing a line is a breaking version change.
 
