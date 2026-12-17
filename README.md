@@ -68,7 +68,7 @@ async fn main() -> std::io::Result<()> {
 
 ## Runnable example
 
-A complete runnable project is in [`examples/demo`](https://github.com/kilork/static-files-ntex/tree/main/examples/demo):
+A complete runnable project is in [`examples/demo`](https://github.com/static-files-rs/static-files-ntex/tree/main/examples/demo):
 
 ```bash
 cd examples/demo

@@ -6,7 +6,7 @@ edition = "2021"
 rust-version = "1.97"
 description = "Ntex service for static-files embedded resources."
 license = "Unlicense OR MIT"
-repository = "https://github.com/kilork/static-files-ntex"
+repository = "https://github.com/static-files-rs/static-files-ntex"
 keywords = ["ntex", "http", "web", "static"]
 categories = ["web-programming::http-server"]
 
