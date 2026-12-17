@@ -14,11 +14,11 @@ Ntex responder integration for embedding and serving [`static-files`](https://cr
 ```toml
 [dependencies]
 ntex = { version = "4.13", features = ["tokio"] }
-static-files = "0.3.1"
+static-files = "0.3.2"
 static-files-ntex = "4.13"
 
 [build-dependencies]
-static-files = "0.3.1"
+static-files = "0.3.2"
 ```
 
 Legacy compatibility selection:
