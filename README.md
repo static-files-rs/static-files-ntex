@@ -14,11 +14,11 @@
 ```toml
 [dependencies]
 ntex = { version = "4.13", features = ["tokio"] }
-static-files = "0.3.4"
+static-files = "0.3.5"
 static-files-ntex = "4.13"
 
 [build-dependencies]
-static-files = "0.3.4"
+static-files = "0.3.5"
 ```
 
 Legacy compatibility selection:

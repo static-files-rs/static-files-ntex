@@ -1,4 +1,4 @@
-//! [`ntex`] responder for [`static-files`](https://docs.rs/static-files/0.3.4/static_files/) embedded resources.
+//! [`ntex`] responder for [`static-files`](https://docs.rs/static-files/0.3.5/static_files/) embedded resources.
 //!
 //! Mount the responder on a catch-all resource:
 //!
