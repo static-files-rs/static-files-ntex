@@ -6,8 +6,8 @@ publish = false
 
 [dependencies]
 ntex = { version = "4.13", features = ["tokio"] }
-static-files = "0.3.2"
+static-files = "0.3.3"
 static-files-ntex = { path = "../.." }
 
 [build-dependencies]
-static-files = "0.3.2"
+static-files = "0.3.3"
